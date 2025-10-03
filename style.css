@@ -1,0 +1,48 @@
+body{
+background: url(/image/backgrond.jpg);
+text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+.p{
+background-color: rgb(208, 243, 238);
+font-size: larger;
+}
+h3{
+    font-size: 25px;
+}
+#nav{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.navs{
+    background-color: yellow;
+    width: 150px;
+    height: 200px;;
+    margin: 10px;
+    text-align: center;
+    border-radius: 8px;
+    border: 5px solid rgb(20, 44, 222);
+    font-family: Arial, sans-serif;
+    display: flexbox;
+    flex-direction :row;
+    justify-content: space-evenly;
+    font-weight: bold;
+}
+.navs:hover{
+    background-color: yellow;
+    color: rgba(236, 11, 11, 0.669);
+    transform: scale(1.1);
+    transition: 0.3s;
+    cursor: pointer;
+    rotate: 3deg;
+}
+button{
+   background-color: rgb(66, 179, 171);
+   border-color:rgb(105, 176, 105) ;
+}
