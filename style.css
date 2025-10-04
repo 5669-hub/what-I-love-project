@@ -5,6 +5,13 @@ text-decoration: none;
 a{
     text-decoration: none;
 }
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.header-buttons{
+   gap: 20px;
+}
 .p{
 background-color: rgb(208, 243, 238);
 font-size: larger;
@@ -45,4 +52,11 @@ h3{
 button{
    background-color: rgb(66, 179, 171);
    border-color:rgb(105, 176, 105) ;
+
+}
+button:hover{
+    box-shadow: 2px;
+    transform: scale(1.1);
+    transition:0.35s;
+    cursor:pointer;
 }
