@@ -41,13 +41,24 @@ tr{
 }
 img{
     height:40vh ;
+    width: 35vw;
+}
+#traveler{
+    height:45vh ;
     width: 30vw;
 }
 .p{
     height:40vh ;
     width: 30vw;
     background-image: linear-gradient(35deg,rgb(248, 241, 235)); 
+  overflow: auto;
 }
+p{
+    font-size: larger;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: justify;
+    text-justify: inter-word;}
 div{
     display: flex;
     justify-content: space-between;
@@ -56,6 +67,7 @@ button{
     background-color: rgb(156, 111, 89);
     border-color:rgb(32, 25, 126) ;
   margin: 20px;
+    border-radius: 4px;
  height: 30px;
  width: 60px;
  }
