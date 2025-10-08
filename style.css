@@ -1,7 +1,13 @@
 body{
-background: url(/image/backgrond.jpg);
-text-decoration: none;
+    background-color:  rgb(237, 231, 199); ; 
+    background-size: cover;
+    background-position: center; 
+    background-repeat: repeat;
+    height: 100vh;
+    padding: 7px;
+  
 }
+
 a{
     text-decoration: none;
 }
@@ -13,8 +19,10 @@ header{
    gap: 20px;
 }
 .p{
-background-color: rgb(208, 243, 238);
+    display:flex;
+background-color: rgb(245, 231, 200);
 font-size: larger;
+box-sizing: border-box;
 }
 h3{
     font-size: 25px;
@@ -42,17 +50,20 @@ h3{
     font-weight: bold;
 }
 .navs:hover{
+    content: "";
     background-color: yellow;
-    color: rgba(236, 11, 11, 0.669);
+    color: rgba(236, 97, 11, 0.669);
     transform: scale(1.1);
     transition: 0.3s;
     cursor: pointer;
     rotate: 3deg;
 }
 button{
-   background-color: rgb(66, 179, 171);
-   border-color:rgb(105, 176, 105) ;
-
+    background-color: rgb(156, 111, 89);
+    border-color:rgb(32, 25, 126) ;
+  margin: 20px;
+ height: 40px;
+ width: 80px;
 }
 button:hover{
     box-shadow: 2px;
